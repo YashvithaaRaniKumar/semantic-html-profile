@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- <head> contains metadata for the browser and search engines -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Personal profile of Yashvithaa Rani Kumar, demonstrating semantic HTML structure.">
+    <title>Yashvithaa Rani Kumar | Semantic Profile</title>
+</head>
+
+<body>
+
+    <!-- <header> contains the primary identity and introductory content -->
+    <header>
+        <!-- <h1> is the main topic of the page. Only one usage per page for best accessibility. -->
+        <h1>Yashvithaa Rani Kumar</h1>
+        <p>"Motivation begins when you touch a mind and stays when you touch a heart."</p>
+
+        <!-- <nav> is reserved for the primary navigation block -->
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Technical Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- <main> holds the unique, central content of the document -->
+    <main>
+
+        <!-- <section> groups related content thematically -->
+        <section id="about">
+            <h2>About Me</h2>
+            <!-- <article> is used for self-contained content that could stand alone -->
+            <article>
+                <!-- Alt text provides a description for screen readers if the image fails to load -->
+                <img src="profile.png" alt="Professional headshot of Yashvithaa Rani Kumar" width="150" height="150">
+                <p>
+                    I am a Computer Science Engineering student aspiring to build accessible and scalable web
+                    applications.
+                    With a strong foundation in coding and design, I aim to combine technical expertise with
+                    administrative impact
+                    in software development or public service.
+                </p>
+            </article>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <!-- Using <article> for the degree isolates it as a distinct entry -->
+            <article>
+                <h3>Bachelor of Engineering (B.E) – CSE</h3>
+                <p>
+                    <strong>Major:</strong> Computer Science and Engineering<br>
+                    Getting strong fundamentals in software principles and system architecture.
+                </p>
+            </article>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <p>Core competencies in web development and data analysis:</p>
+            <!-- Unordered list avoids implying a specific rank or sequence -->
+            <ul>
+                <li><strong>Web Technologies:</strong> HTML5, CSS3, JavaScript</li>
+                <li><strong>Tools & Version Control:</strong> Git, GitHub</li>
+                <li><strong>Analysis:</strong> Data Visualization, Analytical Thinking</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Information</h2>
+            <!-- <address> is specifically for contact information of the document author -->
+            <address>
+                <p>
+                    <strong>Email:</strong> <a href="mailto:yashvie002@gmail.com">yashvie002@gmail.com</a>
+                </p>
+                <p>
+                    <!-- Improved security with rel="noopener noreferrer" for external links -->
+                    <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/yashvithaa-rani-kumar-114a91327"
+                        target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+                </p>
+            </address>
+        </section>
+
+    </main>
+
+    <!-- <footer> marks the end of the content info -->
+    <footer>
+        <p>&copy; 2026 Yashvithaa Rani Kumar. Pure Semantic HTML5 Implementation.</p>
+    </footer>
+
+</body>
+
+</html>
